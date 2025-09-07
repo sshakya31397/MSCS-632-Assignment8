@@ -1,0 +1,29 @@
+% children
+?- child(C, john).
+?- child(C, alice).
+
+% siblings
+?- sibling(bob, S).
+?- sibling(carol, S).
+
+% brother/sister
+?- brother(bob, Who).
+?- sister(carol, Who).
+
+% grandparents
+?- grandparent(john, GChild).
+?- grandparent(alice, GChild).
+
+% cousins
+?- cousin(emma, grace).
+?- cousin(frank, grace).
+?- cousin(emma, frank).
+
+% descendants
+?- all_descendants(john, L).
+?- all_descendants(bob, L).
+?- print_descendants(john).
+
+% misc
+?- parent(P, emma).
+?- setof(GP, grandparent(GP, emma), GPs).
